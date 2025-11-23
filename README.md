@@ -1,2 +1,2 @@
-# zooks-multipurpose-zoo
-Zooks - Multipurpose Zoo
+# zooks-zoo
+Zooks - Zoo
